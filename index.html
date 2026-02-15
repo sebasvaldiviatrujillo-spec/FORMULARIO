@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Formulario</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+<form action="registrardatos.php" method="post">
+    ingrese su ususario:
+    <input type="text" name="nombre" size="20"><br>
+    <br>
+    ingrese su clave:
+    <input type="password" name="clave" size="12"><br>
+    <br>
+    repita su clave:
+    <input type="password" name="clave" size="12"><br>
+    <br>
+    ingrese su mail:
+    <input type="text" name="mail" size="40"><br>
+    <br>
+    Apellido:
+    <input type="text" name="Apellido" size="35"><br>
+    <br>
+    Nombre:
+    <input type="text" name="Nombre" size="35"><br>
+    <br>
+     Seleccione su pais:
+  <select name="pais"><br>
+    <option value="1">Argentina</option>
+    <option value="2">España</option>
+    <option value="3">México</option>
+    <option value="4">Guatemala</option>
+    <option value="5">Honduras</option>
+    <option value="7">El Salvador</option>
+    <option value="8">Venezuela</option>
+    <option value="9">Colombia</option>
+    <option value="10">Cuba</option>
+    <option value="11">Bolivia</option>
+    <option value="13">Perú</option>
+    <option value="14">Ecuador</option>
+    <option value="15">Paraguay</option>
+    <option value="16">Uruguay</option>
+    <option value="17">Chile</option>
+  </select><br>
+  <br>
+  Provinencia:
+  <input type="text" name="Provinencia" size="30"><br>
+  <br>
+  Codigo Postal:
+  <input type="number" name="Codigo" size="12"><br>
+  <br>
+  Genero:<br>
+  <input type="radio" name="Hombre" value="1">Hombre<br>
+  <input type="radio" name="Mujer" value="2">Mujer<br>
+  <input type="radio" name="Otros" value="3">Otros<br>
+  Fecha de nacimiento:<br>
+  <input type="date" name="Fecha" size="10"><br>
+  Comentarios:<br>
+  <textarea name="Comentarios" rows="5" cols="60"></textarea><br>
+  Acepto los terminos<br>
+  y condiciones
+  <input type="checkbox" name="Acepto">Acepto<br>
+  <input type="submit" value="Acepto">
+</form>
+</body>
+</html>
